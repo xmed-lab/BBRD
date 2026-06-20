@@ -109,7 +109,7 @@ BBRD/
 ## Installation
 
 ```bash
-git clone https://github.com/<your-username>/BBRD.git
+git clone https://github.com/Sungjun01/BBRD.git
 cd BBRD
 pip install -r requirements.txt
 ```
