@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Data & datasets (download separately — see README)
+datasets/
+data/
+*.h5
+*.lmdb
+
+# Training artifacts
+outputs/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.log
+history.json
+
+# Figures / results
+*.png
+*.jpg
+*.pdf
+!assets/*.png
+!assets/*.jpg
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+.cursor/

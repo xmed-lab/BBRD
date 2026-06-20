@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "The Devil is in the Dark Pixels: Toward Brightness Bias-Robust Denoising"
+authors:
+  - family-names: Cho
+    given-names: Sungjun
+  - family-names: Chen
+    given-names: Zhuangzhuang
+  - family-names: Li
+    given-names: Xiaomeng
+preferred-citation:
+  type: conference-paper
+  title: "The Devil is in the Dark Pixels: Toward Brightness Bias-Robust Denoising"
+  authors:
+    - family-names: Cho
+      given-names: Sungjun
+    - family-names: Chen
+      given-names: Zhuangzhuang
+    - family-names: Li
+      given-names: Xiaomeng
+  collection-title: "European Conference on Computer Vision (ECCV)"
+  year: 2026

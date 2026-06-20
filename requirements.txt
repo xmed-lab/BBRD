@@ -1,0 +1,12 @@
+# Core
+torch>=2.0.0
+torchvision>=0.15.0
+numpy>=1.24.0
+Pillow>=9.0.0
+tqdm>=4.65.0
+einops>=0.6.0          # required by the Restormer backbone
+scikit-learn>=1.2.0    # GMM brightness-band fitting (pure-NumPy fallback included)
+
+# Optional (extra metrics only)
+# scikit-image>=0.20    # utils.utils.ssim_skimage (the default ssim is pure-torch)
+# pyiqa>=0.1.7          # perceptual metrics (LPIPS, etc.)
